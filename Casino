@@ -1,0 +1,41 @@
+casino-platform-template/
+├── backend/
+│   ├── server.js
+│   ├── package.json
+│   ├── config/db.js
+│   ├── sampleData.js
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Transaction.js
+│   │   ├── Bonus.js
+│   │   └── Withdrawal.js
+│   ├── routes/
+│   │   ├── auth.js
+│   │   ├── game.js
+│   │   ├── payment.js
+│   │   ├── crypto.js
+│   │   ├── admin.js
+│   │   └── referral.js
+│   └── ai/riskEngine.js
+├── frontend/
+│   ├── package.json
+│   ├── public/
+│   │   └── index.html
+│   └── src/
+│       ├── App.js
+│       ├── index.js
+│       ├── pages/
+│       │   ├── Home.js
+│       │   ├── Lobby.js
+│       │   ├── Game.js
+│       │   ├── Dashboard.js
+│       │   ├── Admin.js
+│       │   ├── Login.js
+│       │   └── Register.js
+│       ├── components/
+│       │   ├── Navbar.js
+│       │   └── GameCard.js
+│       └── styles/theme.js
+└── mobile/
+    ├── package.json
+    └── App.js
